@@ -132,6 +132,26 @@ footer a{color:white}
   .cards{grid-template-columns:repeat(2,1fr)}
   .grid3{grid-template-columns:1fr}
 }
+
+  .personagens {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin: 30px auto;
+}
+
+.personagem {
+  text-align: center;
+  max-width: 350px;
+}
+
+.personagem img {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  object-fit: contain;
+}
 </style>
 </head>
 <body>
@@ -165,39 +185,21 @@ footer a{color:white}
   </div>
 
   <section id="personagens">
-    <div class="section-title">
-      <h2>Amigos que ensinam brincando</h2>
-      <p>Conheça os personagens que vão acompanhar cada descoberta.</p>
+  <h2>Nossos personagens</h2>
+  <p>Amigos especiais que acompanham as crianças em cada descoberta!</p>
+
+  <div class="personagens">
+    <div class="personagem">
+      <img src="personagens.png" alt="Tico, Lila, Beto e Dona Mimosa">
+      <h3>Tico, Lila, Beto e Dona Mimosa</h3>
     </div>
-    <div class="cards">
-      <article class="card">
-        <div class="avatar peach">🐰</div>
-        <h3>Tico</h3>
-        <p>Um amigo especial para viver novas descobertas.</p>
-      </article>
-      <article class="card">
-        <div class="avatar lilac">🦋</div>
-        <h3>Lila</h3>
-        <p>Uma companheira para imaginar e explorar.</p>
-      </article>
-      <article class="card">
-        <div class="avatar yellow">🐶</div>
-        <h3>Beto</h3>
-        <p>Histórias e brincadeiras para aprender juntos.</p>
-      </article>
-      <article class="card">
-        <div class="avatar green">🐮</div>
-        <h3>Dona Mimosa</h3>
-        <p>Uma presença carinhosa em nosso universo.</p>
-      </article>
-      <article class="card">
-        <div class="avatar blue">✨</div>
-        <h3>Lume</h3>
-        <p>Um convite para descobrir coisas novas.</p>
-      </article>
+
+    <div class="personagem">
+      <img src="lume.png" alt="Lume">
+      <h3>Lume</h3>
     </div>
-    <p class="note">Os desenhos originais dos personagens serão adicionados nesta página na próxima etapa.</p>
-  </section>
+  </div>
+</section>
 
   <section class="episodes" id="historias">
     <div class="section-title">
